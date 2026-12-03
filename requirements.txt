@@ -1,0 +1,9 @@
+langgraph
+langchain
+langchain-google-genai
+langchain_groq
+requests
+beautifulsoup4
+lxml
+fastapi
+uvicorn
